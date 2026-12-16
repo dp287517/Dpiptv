@@ -757,8 +757,6 @@ https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8
 https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8
 #EXTINF:-1 tvg-id="KpopTVPlay.br@SD",KpopTV Play (720p)
 https://live.kpoptv.top/cdn/index.m3u8
-#EXTINF:-1 tvg-id="TooncastBrasil.br@SD",Tooncast Brasil (480p)
-https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8
 #EXTINF:-1 tvg-id="EUTV.br@SD",EUTV (1080p)
 https://srt01.logicahost.com.br/kc_eutv/index.m3u8
 #EXTINF:-1 tvg-id="TVCAJUIWEB.br@HD",TV CAJUI WEB
@@ -767,3 +765,65 @@ https://stmv2.srvif.com/tvcajui/tvcajui/playlist.m3u8
 https://x1co.com.br/hls/stream.m3u8
 #EXTINF:-1 tvg-id="NickOnlineBobEsponja.br@HD",NickOnline Bob Esponja (720p) [Not 24/7]
 https://bob.x1co.com.br/hls/stream.m3u8
+#EXTINF:-1 tvg-id="RedeTV.br@HD",Rede TV! (720p)
+https://streaming.sattvgo.com.br/REDE_TV_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="TVGloboSaoPaulo.br@SD",TV Globo Sao Paulo (720p)
+https://streaming.sattvgo.com.br/GLOBO_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="Record.br@SD",Record (720p)
+https://streaming.sattvgo.com.br/RECORD/playlist.m3u8
+#EXTINF:-1 tvg-id="Band.br@SD",Band (720p)
+https://streaming.sattvgo.com.br/BAND_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="Cinemax.br@SD",Cinemax (720p)
+https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8
+#EXTINF:-1 tvg-id="DiscoveryTheater.br@SD",Discovery Theater (720p)
+https://streaming.sattvgo.com.br/DISCOVERY_THEATER_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="InvestigationDiscovery.br@SD",Investigation Discovery (720p)
+https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="History.br@SD",History (720p)
+https://streaming.sattvgo.com.br/HISTORY_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="ESPN.br@HD",ESPN HD (720p)
+https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="ESPN3.br@HD",ESPN 3 HD (720p)
+https://streaming.sattvgo.com.br/ESPN3_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="ESPN4.br@HD",ESPN 4 HD (720p)
+https://streaming.sattvgo.com.br/ESPN4_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="HBO.br@HD",HBO HD (720p)
+https://streaming.sattvgo.com.br/HBO/playlist.m3u8
+#EXTINF:-1 tvg-id="HBO2.br@SD",HBO 2 (720p)
+https://streaming.sattvgo.com.br/HBO2/playlist.m3u8
+#EXTINF:-1 tvg-id="HBOPlus.br@SD",HBO+ (720p)
+https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8
+#EXTINF:-1 tvg-id="HBOSignature.br@SD",HBO Signature (720p)
+https://streaming.sattvgo.com.br/HBO_SIGNATURE/playlist.m3u8
+#EXTINF:-1 tvg-id="HBOFamily.br@SD",HBO Family (720p)
+https://streaming.sattvgo.com.br/HBO_FAMILY/playlist.m3u8
+#EXTINF:-1 tvg-id="HBOMundi.br@SD",HBO Mundi (720p)
+https://streaming.sattvgo.com.br/HBO_MUNDI_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="HBOPop.br@SD",HBO Pop (720p)
+https://streaming.sattvgo.com.br/HBO_POP_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="BandNews.br@SD",BandNews (720p)
+https://streaming.sattvgo.com.br/BAND_NEWS_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="BandSports.br@SD",Band Sports (720p)
+https://streaming.sattvgo.com.br/BAND_SPORTS_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="AXN.br@SD",AXN (720p)
+https://streaming.sattvgo.com.br/AXN_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="SonyChannel.br@SD",Sony Channel (720p)
+https://streaming.sattvgo.com.br/SONY_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="SBTNacional.br@SD",SBT Nacional (720p)
+https://streaming.sattvgo.com.br/SBT_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="AnimalPlanet.br@HD",Animal Planet HD (720p)
+https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="TVCultura.br@SD",TV Cultura (720p)
+https://streaming.sattvgo.com.br/TV_CULTURA_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="TVRaTimBum.br@SD",TV Ra Tim Bum (720p)
+https://streaming.sattvgo.com.br/RATIMBUM/playlist.m3u8
+#EXTINF:-1 tvg-id="FishTV.br@SD",Fish TV (720p)
+https://streaming.sattvgo.com.br/FISH_TV_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="UrbanKids.br@SD",Urban Kids (720p)
+https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8
+#EXTINF:-1 tvg-id="UrbanDocs.br@SD",Urban Docs (720p)
+https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8
+#EXTINF:-1 tvg-id="TVEscola.br@SD",TV Escola (720p)
+https://streaming.sattvgo.com.br/TV_ESCOLA/playlist.m3u8
+#EXTINF:-1 tvg-id="ConexaoTV.br@SD",Conexao TV (720p)
+https://5ffab78b24f94.streamlock.net/conexaotv/conexaotv/playlist.m3u8
